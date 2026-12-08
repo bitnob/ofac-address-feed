@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07T00:26:17.738103167Z",
+  "generated_at": "2026-12-08T00:23:25.301899948Z",
   "source_url": "https://sanctionslistservice.ofac.treas.gov/api/PublicationPreview/exports/sdn_advanced.xml",
-  "source_last_modified": "Wed, 02 Dec 2026 14:33:17 GMT",
-  "source_sha256": "10e41d9b2b3650b719bbd344d4714a150090b9bf7462c61d2d2629cf9edee401",
+  "source_last_modified": "Mon, 07 Dec 2026 15:02:06 GMT",
+  "source_sha256": "60866bf00b5c5f8ce13f0fbe8e33c47727652b859df82ad8c1db4a9f7911ff86",
   "total": 1078,
   "per_chain_counts": {
     "ARB": 1,
